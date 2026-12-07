@@ -1,6 +1,6 @@
 ### Hi, I'm Bogdan Vasile
 
-**Senior Frontend Engineer** in **Bucharest, Romania**, specialized in **frontend development** and expanding into **full-stack engineering**. I use **AI-augmented workflows**, from planning to optimization, to ship **polished, production-ready products** faster.
+**Senior Frontend Engineer** based in **Bucharest, Romania**, specialized in **frontend development** and expanding into **full-stack engineering**. I use **AI-augmented workflows**, from planning to optimization, to ship **polished, production-ready products** faster.
 
 **10+ years** of frontend work. Primary stack **Vue / Nuxt**; also **React / Next**.
 
